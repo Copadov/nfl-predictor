@@ -1,33 +1,34 @@
-# Pronósticos NFL — Temporada 2026, Semana 13
+# Pronósticos NFL — Temporada 2026, Semana 14
 
-**Historial del modelo:** 112/179 aciertos a ganador (62.6%), error promedio en total de puntos: 11.4 pts.
+**Historial del modelo:** 121/193 aciertos a ganador (62.7%), error promedio en total de puntos: 11.4 pts.
 
 ## Pronósticos de la semana
 
 | Partido | Pick | Prob. victoria | Marcador proyectado | Total proyectado |
 |---|---|---|---|---|
-| KC @ LA | **LA** | 60.4% | KC 21.8 - 20.9 LA | 42.7 |
-| DET @ ATL | **DET** | 64.0% | DET 27.7 - 18.1 ATL | 45.8 |
-| JAX @ CHI | **CHI** | 55.4% | JAX 24.5 - 22.0 CHI | 46.5 |
-| CIN @ CLE | **CIN** | 59.8% | CIN 26.2 - 20.6 CLE | 46.8 |
-| GB @ NO | **GB** | 56.9% | GB 23.1 - 21.0 NO | 44.1 |
-| SF @ NYG | **SF** | 60.9% | SF 26.8 - 22.6 NYG | 49.4 |
-| LAC @ TB | **TB** | 66.3% | LAC 19.7 - 24.5 TB | 44.2 |
-| WAS @ TEN | **WAS** | 60.0% | WAS 28.4 - 22.8 TEN | 51.2 |
-| PHI @ ARI | **PHI** | 56.3% | PHI 23.1 - 18.0 ARI | 41.1 |
-| MIA @ DEN | **DEN** | 78.6% | MIA 18.3 - 25.7 DEN | 44.0 |
-| CAR @ MIN | **MIN** | 70.3% | CAR 21.7 - 21.7 MIN | 43.4 |
-| BUF @ NE | **BUF** | 57.4% | BUF 28.9 - 18.9 NE | 47.8 |
-| HOU @ PIT | **PIT** | 55.1% | HOU 24.1 - 19.9 PIT | 44.0 |
-| DAL @ SEA | **SEA** | 73.1% | DAL 25.2 - 25.9 SEA | 51.1 |
+| MIN @ NE | **NE** | 54.0% | MIN 21.8 - 21.3 NE | 43.1 |
+| TB @ BAL | **BAL** | 57.4% | TB 25.4 - 22.9 BAL | 48.3 |
+| NO @ CAR | **CAR** | 65.4% | NO 20.9 - 24.7 CAR | 45.6 |
+| KC @ CIN | **CIN** | 51.8% | KC 21.3 - 21.1 CIN | 42.4 |
+| ATL @ CLE | **CLE** | 62.3% | ATL 18.9 - 22.8 CLE | 41.7 |
+| TEN @ DET | **DET** | 84.1% | TEN 22.9 - 32.7 DET | 55.6 |
+| CHI @ MIA | **CHI** | 69.3% | CHI 26.4 - 19.0 MIA | 45.4 |
+| DEN @ NYJ | **DEN** | 66.8% | DEN 25.3 - 21.1 NYJ | 46.4 |
+| IND @ PHI | **PHI** | 64.3% | IND 21.0 - 23.9 PHI | 44.9 |
+| HOU @ WAS | **HOU** | 54.6% | HOU 24.0 - 21.3 WAS | 45.3 |
+| LAC @ LV | **LV** | 58.1% | LAC 24.2 - 25.3 LV | 49.5 |
+| NYG @ SEA | **SEA** | 75.3% | NYG 21.1 - 21.6 SEA | 42.7 |
+| LA @ SF | **SF** | 62.5% | LA 23.9 - 22.6 SF | 46.5 |
+| BUF @ GB | **BUF** | 57.5% | BUF 24.8 - 17.9 GB | 42.7 |
+| PIT @ JAX | **JAX** | 63.1% | PIT 20.4 - 24.2 JAX | 44.6 |
 
 ## Parlay sugerido (mayor confianza)
 
-1. **DEN** gana — 78.6% de probabilidad
-2. **SEA** gana — 73.1% de probabilidad
-3. **MIN** gana — 70.3% de probabilidad
+1. **DET** gana — 84.1% de probabilidad
+2. **SEA** gana — 75.3% de probabilidad
+3. **CHI** gana — 69.3% de probabilidad
 
-Probabilidad combinada estimada: **40.4%**
+Probabilidad combinada estimada: **43.9%**
 
 _Nota: esta probabilidad es del modelo propio (basado en Elo + estadísticas), no viene de una casa de apuestas real. Sin una API de cuotas conectada todavía no podemos calcular el pago real del parlay ni comparar valor contra el mercado._
 
