@@ -1,35 +1,35 @@
-# Pronósticos NFL — Temporada 2026, Semana 15
+# Pronósticos NFL — Temporada 2026, Semana 16
 
-**Historial del modelo:** 131/208 aciertos a ganador (63.0%), error promedio en total de puntos: 11.4 pts.
+**Historial del modelo:** 138/224 aciertos a ganador (61.6%), error promedio en total de puntos: 11.3 pts.
 
 ## Pronósticos de la semana
 
 | Partido | Pick | Prob. victoria | Marcador proyectado | Total proyectado |
 |---|---|---|---|---|
-| SF @ LAC | **SF** | 68.8% | SF 28.5 - 18.5 LAC | 47.0 |
-| SEA @ PHI | **SEA** | 65.7% | SEA 26.3 - 20.0 PHI | 46.3 |
-| CHI @ BUF | **BUF** | 65.0% | CHI 22.7 - 22.6 BUF | 45.3 |
-| CIN @ CAR | **CIN** | 53.9% | CIN 25.0 - 22.9 CAR | 47.9 |
-| MIA @ GB | **GB** | 75.6% | MIA 18.4 - 25.8 GB | 44.2 |
-| JAX @ HOU | **HOU** | 51.4% | JAX 22.4 - 22.0 HOU | 44.4 |
-| CLE @ NYG | **NYG** | 57.0% | CLE 22.6 - 21.7 NYG | 44.3 |
-| BAL @ PIT | **PIT** | 64.8% | BAL 18.5 - 24.1 PIT | 42.6 |
-| NO @ TB | **TB** | 70.0% | NO 19.7 - 23.0 TB | 42.7 |
-| IND @ TEN | **IND** | 57.0% | IND 25.7 - 26.0 TEN | 51.7 |
-| ATL @ WAS | **WAS** | 65.0% | ATL 19.0 - 23.9 WAS | 42.9 |
-| NYJ @ ARI | **ARI** | 56.6% | NYJ 25.0 - 19.6 ARI | 44.6 |
-| DAL @ LA | **LA** | 71.3% | DAL 25.5 - 27.7 LA | 53.2 |
-| DEN @ LV | **DEN** | 68.3% | DEN 27.0 - 20.2 LV | 47.2 |
-| DET @ MIN | **MIN** | 55.1% | DET 22.6 - 21.1 MIN | 43.7 |
-| NE @ KC | **KC** | 63.0% | NE 19.2 - 23.2 KC | 42.4 |
+| HOU @ PHI | **HOU** | 55.1% | HOU 25.4 - 19.3 PHI | 44.7 |
+| GB @ CHI | **CHI** | 64.9% | GB 23.6 - 27.5 CHI | 51.1 |
+| BUF @ DEN | **BUF** | 51.6% | BUF 24.4 - 23.7 DEN | 48.1 |
+| LA @ SEA | **SEA** | 64.0% | LA 17.3 - 22.5 SEA | 39.8 |
+| CIN @ IND | **CIN** | 54.0% | CIN 23.6 - 20.7 IND | 44.3 |
+| WAS @ MIN | **MIN** | 71.7% | WAS 18.9 - 20.3 MIN | 39.2 |
+| TB @ ATL | **ATL** | 50.7% | TB 25.1 - 19.7 ATL | 44.8 |
+| CLE @ BAL | **BAL** | 60.6% | CLE 25.4 - 20.5 BAL | 45.9 |
+| LAC @ MIA | **MIA** | 50.8% | LAC 24.7 - 20.2 MIA | 44.9 |
+| ARI @ NO | **NO** | 64.5% | ARI 25.2 - 26.3 NO | 51.5 |
+| NE @ NYJ | **NE** | 60.6% | NE 23.1 - 21.0 NYJ | 44.1 |
+| CAR @ PIT | **PIT** | 62.6% | CAR 24.6 - 22.8 PIT | 47.4 |
+| TEN @ LV | **LV** | 61.2% | TEN 27.2 - 26.1 LV | 53.3 |
+| SF @ KC | **SF** | 51.1% | SF 23.5 - 20.6 KC | 44.1 |
+| JAX @ DAL | **JAX** | 60.5% | JAX 29.8 - 23.9 DAL | 53.7 |
+| NYG @ DET | **DET** | 74.7% | NYG 21.5 - 28.1 DET | 49.6 |
 
 ## Parlay sugerido (mayor confianza)
 
-1. **GB** gana — 75.6% de probabilidad
-2. **LA** gana — 71.3% de probabilidad
-3. **TB** gana — 70.0% de probabilidad
+1. **DET** gana — 74.7% de probabilidad
+2. **MIN** gana — 71.7% de probabilidad
+3. **CHI** gana — 64.9% de probabilidad
 
-Probabilidad combinada estimada: **37.7%**
+Probabilidad combinada estimada: **34.7%**
 
 _Nota: esta probabilidad es del modelo propio (basado en Elo + estadísticas), no viene de una casa de apuestas real. Sin una API de cuotas conectada todavía no podemos calcular el pago real del parlay ni comparar valor contra el mercado._
 
